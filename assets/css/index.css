@@ -302,22 +302,135 @@ body {
     }
 
     .mmcp-content,
+    .mmdev-content,
     .litualai-content,
+    .mmgames-content,
     .mml-content,
     .morgann-music-content {
         padding: 40px 20px;
     }
 
     .mmcp-content h1,
+    .mmdev-content h1,
     .litualai-content h1,
+    .mmgames-content h1,
     .mml-content h1 {
         font-size: 24pt;
     }
 
     .mmcp-content p,
+    .mmdev-content p,
     .litualai-content p,
+    .mmgames-content p,
     .mml-content p,
     .morgann-music-content p {
         font-size: 14pt;
     }
+
+}
+
+/* Morgann Dev CP */
+.mmdev {
+    background-color: #c4d3ce;
+    border-bottom: 10px solid var(--bg-accueil);
+}
+
+.mmdev-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: flex-start;
+    align-items: flex-start;
+}
+
+.mmdev-content h1 {
+    font-size: 36pt;
+    font-weight: 700;
+    color: #042e13;
+}
+
+.mmdev-content p {
+    font-size: 16pt;
+    font-weight: 400;
+    color: #1a3c27;
+}
+
+.mmdev-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.mmdev-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 28px;
+    background: #042e13;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.mmdev-button:hover {
+    background: #0a4f23;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(4, 46, 19, 0.25);
+}
+
+/* Morgann Music Games */
+.mmgames {
+    background-color: #f0f4fb;
+    border-bottom: 10px solid var(--bg-accueil);
+}
+
+.mmgames-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: flex-start;
+    align-items: flex-start;
+}
+
+.mmgames-content h1 {
+    font-size: 36pt;
+    font-weight: 700;
+    color: #0b132b;
+}
+
+.mmgames-content p {
+    font-size: 16pt;
+    font-weight: 400;
+    color: #3a506b;
+}
+
+.mmgames-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.mmgames-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 28px;
+    background: #0066ff;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.mmgames-button:hover {
+    background: #0052cc;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 102, 255, 0.25);
 }
