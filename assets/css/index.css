@@ -16,29 +16,97 @@ body {
     font-family: 'Poppins', sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* Accueil */
 .accueil {
+    position: relative;
     border-bottom: 10px solid var(--bg-accueil);
+    background-color: var(--bg-accueil);
+    background-image: 
+        radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.75) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(164, 228, 187, 0.6) 0%, transparent 50%);
+    padding: 160px 20px 100px 20px;
+    overflow: hidden;
 }
 
 .accueil-content {
+    max-width: 1200px;
+    margin: 0 auto;
     text-align: left;
-    margin: 180px 0 0 45px;
-    padding: 0;
     color: var(--txt-fn);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.accueil-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 50px;
+    font-size: 11pt;
+    font-weight: 500;
+    color: #1a3c27;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 15px rgba(19, 31, 22, 0.04);
 }
 
 .accueil-content h1 {
-    font-size: 34pt;
-    font-weight: 600;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.accueil-content h1 .highlight {
+    background: linear-gradient(135deg, #131F16 0%, #2d6a4f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
 .accueil-content p {
-    font-size: 20pt;
+    font-size: clamp(1.1rem, 2vw, 1.45rem);
     font-weight: 400;
-    margin-bottom: 80px;
+    color: rgba(19, 31, 22, 0.8);
+    max-width: 680px;
+    line-height: 1.5;
+    margin-bottom: 12px;
 }
 
+.accueil-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.accueil-pill {
+    padding: 10px 22px;
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(19, 31, 22, 0.12);
+    border-radius: 50px;
+    color: var(--txt-fn);
+    text-decoration: none;
+    font-size: 11.5pt;
+    font-weight: 500;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: all 0.25s ease;
+}
+
+.accueil-pill:hover {
+    background: #131F16;
+    color: #d7f1e0;
+    border-color: #131F16;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(19, 31, 22, 0.15);
+}
 /* Section Morgann Music en Bleu Alice (#F0F8FA) */
 .morgann-music-section {
     background-color: #F0F8FA;
@@ -151,6 +219,279 @@ body {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
+/* Morgann Music Link */
+.mml {
+    background-color: #EAEAFF;
+    border-bottom: 10px solid var(--bg-accueil);
+}
+
+.mml-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    align-items: center;
+}
+
+.mml-content h1 {
+    font-size: 36pt;
+    font-weight: 600;
+    color: #291EAA;
+}
+
+.mml-content p {
+    font-size: 16pt;
+    font-weight: 400;
+    color: #291EAA;
+}
+
+.mml-content p.by {
+    font-size: 13pt;
+    font-weight: 500;
+    color: #291EAA;
+    background: #2a1eaa23;
+    padding: 6px 18px;
+    border-radius: 50px;
+}
+
+.mml-content img {
+    width: 150px;
+    height: auto;
+    opacity: 0.8;
+}
+
+.mml-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.mml-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 28px;
+    background: #2a1eaa23;
+    border: 1px solid #291EAA;
+    color: #291EAA;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.mml-button:hover {
+    background: #291EAA;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Morgann Music Play */
+.mmplay {
+    background-color: #FFF8F0;
+    border-bottom: 10px solid var(--bg-accueil);
+}
+
+.mmplay-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    align-items: center;
+}
+
+.mmplay-content h1 {
+    font-size: 36pt;
+    font-weight: 600;
+    color: #000000;
+}
+
+.mmplay-content p {
+    font-size: 16pt;
+    font-weight: 400;
+    color: #000000;
+}
+
+.mmplay-content p.by {
+    font-size: 13pt;
+    font-weight: 500;
+    color: #ffffff;
+    background: #FF4FA0;
+    padding: 6px 18px;
+    border-radius: 50px;
+}
+
+.mmplay-content img {
+    width: 150px;
+    height: auto;
+    opacity: 0.9;
+}
+
+.mmplay-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.mmplay-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 28px;
+    background: rgba(255, 255, 255, 0);
+    border: 1px solid #FF4FA0;
+    color: #FF4FA0;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.mmplay-button:hover {
+    background: #FF4FA0;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Morgann Music Lyrics */
+.mmlyrics {
+    background-color: #F7F8F9;
+    background-image:
+        radial-gradient(circle at 12% 8%, rgba(234, 255, 198, 0.61), transparent 38%),
+        radial-gradient(circle at 88% 15%, rgba(252, 143, 176, 0.49), transparent 40%);
+    background-attachment: fixed;
+    border-bottom: 10px solid var(--bg-accueil);
+}
+
+.mmlyrics-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    align-items: center;
+}
+
+.mmlyrics-content h1 {
+    font-size: 36pt;
+    font-weight: 600;
+    color: #000000;
+}
+
+.mmlyrics-content p {
+    font-size: 16pt;
+    font-weight: 400;
+    color: #000000;
+}
+
+.mmlyrics-content p.by {
+    font-size: 13pt;
+    font-weight: 500;
+    color: #000000;
+    background: linear-gradient(135deg, rgb(234, 255, 198), rgb(252, 143, 176));   
+     padding: 6px 18px;
+    border-radius: 50px;
+}
+
+.mmlyrics-content img {
+    width: 150px;
+    height: auto;
+    opacity: 0.9;
+}
+
+.mmlyrics-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.mmlyrics-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 28px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgba(255, 181, 217, 0.59);
+    color: rgb(252, 143, 176);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.mmlyrics-button:hover {
+    background: #fff0f5;
+    color: #f06a93;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Morgann Dev CP */
+.mmdev {
+    background-color: #c4d3ce;
+    border-bottom: 10px solid var(--bg-accueil);
+}
+
+.mmdev-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: flex-start;
+    align-items: flex-start;
+}
+
+.mmdev-content h1 {
+    font-size: 36pt;
+    font-weight: 700;
+    color: #042e13;
+}
+
+.mmdev-content p {
+    font-size: 16pt;
+    font-weight: 400;
+    color: #1a3c27;
+}
+
+.mmdev-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.mmdev-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 28px;
+    background: #042e13;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.mmdev-button:hover {
+    background: #0a4f23;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(4, 46, 19, 0.25);
+}
+
 /* Litual AI */
 .litualai {
     background-color: #ffed9b;
@@ -220,168 +561,6 @@ body {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
-/* Morgann Music Link */
-.mml {
-    background-color: #9078c9;
-    border-bottom: 10px solid var(--bg-accueil);
-}
-
-.mml-content {
-    max-width: 1200px;
-    margin: auto;
-    padding: 80px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-    text-align: center;
-    align-items: center;
-}
-
-.mml-content h1 {
-    font-size: 36pt;
-    font-weight: 600;
-    color: #f7eeff;
-}
-
-.mml-content p {
-    font-size: 16pt;
-    font-weight: 400;
-    color: #e8cdff;
-}
-
-.mml-content img {
-    width: 150px;
-    height: auto;
-    opacity: 0.8;
-}
-
-.mml-buttons {
-    display: flex;
-    gap: 20px;
-}
-
-.mml-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    padding: 12px 28px;
-    background: rgba(225, 199, 255, 0.1);
-    border: 1px solid rgba(232, 169, 255, 0.3);
-    color: #f6eaff;
-    text-decoration: none;
-    border-radius: 50px;
-    font-weight: 500;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    transition: all 0.3s ease;
-}
-
-.mml-button:hover {
-    background: #f4e4ff;
-    color: #9078c9;
-    transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-}
-
-/* Media Queries */
-@media (max-width: 768px) {
-    .accueil-content {
-        margin: 100px 0 0 20px;
-    }
-
-    .accueil-content h1 {
-        font-size: 24pt;
-    }
-
-    .accueil-content p {
-        font-size: 14pt;
-    }
-
-    .morgann-music-content .mm-logo {
-        width: 180px;
-    }
-
-    .mmcp-content,
-    .mmdev-content,
-    .litualai-content,
-    .mmgames-content,
-    .mml-content,
-    .morgann-music-content {
-        padding: 40px 20px;
-    }
-
-    .mmcp-content h1,
-    .mmdev-content h1,
-    .litualai-content h1,
-    .mmgames-content h1,
-    .mml-content h1 {
-        font-size: 24pt;
-    }
-
-    .mmcp-content p,
-    .mmdev-content p,
-    .litualai-content p,
-    .mmgames-content p,
-    .mml-content p,
-    .morgann-music-content p {
-        font-size: 14pt;
-    }
-
-}
-
-/* Morgann Dev CP */
-.mmdev {
-    background-color: #c4d3ce;
-    border-bottom: 10px solid var(--bg-accueil);
-}
-
-.mmdev-content {
-    max-width: 1200px;
-    margin: auto;
-    padding: 80px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-    text-align: flex-start;
-    align-items: flex-start;
-}
-
-.mmdev-content h1 {
-    font-size: 36pt;
-    font-weight: 700;
-    color: #042e13;
-}
-
-.mmdev-content p {
-    font-size: 16pt;
-    font-weight: 400;
-    color: #1a3c27;
-}
-
-.mmdev-buttons {
-    display: flex;
-    gap: 20px;
-}
-
-.mmdev-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    padding: 12px 28px;
-    background: #042e13;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 50px;
-    font-weight: 500;
-    transition: all 0.3s ease;
-}
-
-.mmdev-button:hover {
-    background: #0a4f23;
-    transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(4, 46, 19, 0.25);
-}
-
 /* Morgann Music Games */
 .mmgames {
     background-color: #f0f4fb;
@@ -411,6 +590,15 @@ body {
     color: #3a506b;
 }
 
+.mmgames-content p.by {
+    font-size: 13pt;
+    font-weight: 500;
+    color: #0066ff;
+    background: rgba(0, 102, 255, 0.1);
+    padding: 6px 18px;
+    border-radius: 50px;
+}
+
 .mmgames-buttons {
     display: flex;
     gap: 20px;
@@ -433,4 +621,55 @@ body {
     background: #0052cc;
     transform: translateY(-3px);
     box-shadow: 0 10px 25px rgba(0, 102, 255, 0.25);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .accueil-content {
+        margin: 100px 0 0 20px;
+    }
+
+    .accueil-content h1 {
+        font-size: 24pt;
+    }
+
+    .accueil-content p {
+        font-size: 14pt;
+    }
+
+    .morgann-music-content .mm-logo {
+        width: 180px;
+    }
+
+    .mmcp-content,
+    .mmdev-content,
+    .litualai-content,
+    .mmgames-content,
+    .mml-content,
+    .mmplay-content,
+    .mmlyrics-content,
+    .morgann-music-content {
+        padding: 40px 20px;
+    }
+
+    .mmcp-content h1,
+    .mmdev-content h1,
+    .litualai-content h1,
+    .mmgames-content h1,
+    .mml-content h1,
+    .mmplay-content h1,
+    .mmlyrics-content h1 {
+        font-size: 24pt;
+    }
+
+    .mmcp-content p,
+    .mmdev-content p,
+    .litualai-content p,
+    .mmgames-content p,
+    .mml-content p,
+    .mmplay-content p,
+    .mmlyrics-content p,
+    .morgann-music-content p {
+        font-size: 14pt;
+    }
 }

@@ -29,7 +29,28 @@
           "@type": "Organization",
           "name": "Morgann Music CP",
           "url": "https://mm-cp.uk",
-          "description": "Label et plateforme de distribution musicale indépendante."
+          "description": "Label et plateforme de distribution musicale indépendante.",
+          "subOrganization": [
+            {
+              "@type": "Organization",
+              "name": "Morgann Music Link",
+              "alternateName": "Morgann Music Send",
+              "url": "https://link.morgannmusic.uk",
+              "description": "Service de centralisation des liens et de redirection vers les plateformes de streaming pour Morgann Music CP."
+            },
+            {
+              "@type": "Organization",
+              "name": "Morgann Music Play",
+              "url": "https://play.morgannmusic.uk",
+              "description": "Plateforme d'écoute et de diffusion musicale rattachée à Morgann Music CP."
+            },
+            {
+              "@type": "Organization",
+              "name": "Morgann Music Lyrics",
+              "url": "https://lyrics.morgannmusic.uk",
+              "description": "Service d'affichage et de gestion des paroles synchronisées rattaché à Morgann Music CP."
+            }
+          ]
         },
         {
           "@type": "Organization",
@@ -47,7 +68,15 @@
           "@type": "Organization",
           "name": "Morgann Music Games",
           "url": "https://games.morgannmusic.uk",
-          "description": "Studio de création de jeux vidéo éditant Rhône Valley Racers."
+          "description": "Studio de création de jeux vidéo éditant Rhône Valley Racers.",
+          "subOrganization": [
+            {
+              "@type": "Organization",
+              "name": "Rhône Valley Racers",
+              "url": "https://games.morgannmusic.uk",
+              "description": "Projet et franchise de jeu vidéo de course 3D développé par Morgann Music Games."
+            }
+          ]
         }
       ]
     }
@@ -69,11 +98,19 @@
     <div id="navbar-container"></div>
     <script src="/assets/js/navbar.js"></script>
 
-    <!-- En-tête / Accueil -->
+<!-- En-tête / Accueil -->
     <section class="accueil">
         <div class="accueil-content">
-            <h1>Voici Morgann Music Platforms.</h1>
-            <p>Découvrez-y toutes les branches et services de l'écosystème.</p>
+            <h1>Voici <span class="highlight">Morgann Music Platforms.</span></h1>
+            <p>Découvrez toutes les branches, services et infrastructures de l'écosystème.</p>
+            
+            <div class="accueil-pills">
+                <a href="#morgann-music" class="accueil-pill">Artiste</a>
+                <a href="#mmcp" class="accueil-pill">Distribution (CP)</a>
+                <a href="#mmdev" class="accueil-pill">Développement</a>
+                <a href="#litualai" class="accueil-pill">Litual AI</a>
+                <a href="#mmgames" class="accueil-pill">Gaming</a>
+            </div>
         </div>
     </section>
 
@@ -103,6 +140,55 @@
                 </a>
                 <a href="https://mm-cp.uk/mentions-legales" target="_blank" class="mmcp-button instagram">
                     Mentions Légales
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Service (Sous-branche CP) : Morgann Music Link -->
+    <section class="mml">
+        <div class="mml-content">
+            <h1>Morgann Music Link.</h1>
+            <p>Morgann Music Link, anciennement Morgann Music Send, est la plateforme de centralisation des liens de
+                Morgann Music CP. Connecté au catalogue, ce service redirige automatiquement vers l'écoute sur tous les flux de
+                streaming.</p>
+            <p class="by">Une sous-branche de Morgann Music CP</p>
+            <img src="assets/img/linkclair.png" alt="Morgann Music Link Logo" style="filter: invert(1)">
+            <div class="mml-buttons">
+                <a href="https://link.morgannmusic.uk" target="_blank" class="mml-button visit-website">
+                    Visiter le site
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Service (Sous-branche CP) : Morgann Music Play -->
+    <section class="mmplay">
+        <div class="mmplay-content">
+            <h1>Morgann Music Play.</h1>
+            <p>Morgann Music Play est le service de lecture et de diffusion audio intégré à l'écosystème de distribution
+                Morgann Music CP, permettant d'écouter directement les sorties du catalogue.</p>
+            <p class="by">Une sous-branche de Morgann Music CP</p>
+            <img src="https://play.morgannmusic.uk/assets/img/icon/logo.svg" alt="Morgann Music Play Logo">
+            <div class="mmplay-buttons">
+                <a href="https://play.morgannmusic.uk" target="_blank" class="mmplay-button visit-website">
+                    Visiter le site
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Service (Sous-branche CP) : Morgann Music Lyrics -->
+    <section class="mmlyrics">
+        <div class="mmlyrics-content">
+            <h1>Morgann Music Lyrics.</h1>
+            <p>Morgann Music Lyrics est la plateforme dédiée à la gestion, la synchronisation et l'affichage des paroles
+                pour les artistes distribués par Morgann Music CP.</p>
+            <p class="by">Une sous-branche de Morgann Music CP</p>
+            <img src="https://lyrics.morgannmusic.uk/assets/img/logo.svg" alt="Morgann Music Lyrics Logo">
+            <div class="mmlyrics-buttons">
+                <a href="https://lyrics.morgannmusic.uk" target="_blank" class="mmlyrics-button visit-website">
+                    Visiter le site
                 </a>
             </div>
         </div>
@@ -148,26 +234,10 @@
             <h1>Morgann Music Games.</h1>
             <p>Morgann Music Games est le studio de création interactive de l'écosystème, actuellement en développement
                 du jeu vidéo de course 3D <strong>Rhône Valley Racers</strong>.</p>
+            <p class="by">Développeur de Rhône Valley Racers (sous-entité Gaming)</p>
             <div class="mmgames-buttons">
                 <a href="https://games.morgannmusic.uk" target="_blank" class="mmgames-button visit-website">
                     Visiter games.morgannmusic.uk
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section Service : Morgann Music Link -->
-    <section class="mml">
-        <div class="mml-content">
-            <h1>Morgann Music Link</h1>
-            <p>Morgann Music Link, anciennement Morgann Music Send, est la plateforme de centralisation des liens de
-                Morgann Music
-                CP. Connecté au catalogue, ce service redirige automatiquement vers l'écoute sur tous les flux de
-                streaming.</p>
-            <img src="assets/img/linkclair.png" alt="Morgann Music Link Logo">
-            <div class="mml-buttons">
-                <a href="https://link.morgannmusic.uk" target="_blank" class="mml-button visit-website">
-                    Visiter le site
                 </a>
             </div>
         </div>
