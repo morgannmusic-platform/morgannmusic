@@ -14,69 +14,125 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Morgann Music Platforms",
-      "url": "https://platforms.morgannmusic.uk",
-      "description": "Société mère regroupant les branches de distribution musicale, développement web, intelligence artificielle et jeux vidéo.",
-      "founder": {
-        "@type": "Person",
-        "name": "Morgann Rachedi",
-        "alternateName": "Morgann Music",
-        "url": "https://morgannmusic.uk"
-      },
-      "subOrganization": [
+      "@graph": [
         {
           "@type": "Organization",
+          "@id": "https://platforms.morgannmusic.uk/#organization",
+          "name": "Morgann Music Platforms",
+          "legalName": "Morgann Music Platforms",
+          "url": "https://platforms.morgannmusic.uk/",
+          "description": "Structure mère regroupant les branches de distribution musicale, développement web, intelligence artificielle et jeux vidéo.",
+          "founder": {
+            "@type": "Person",
+            "@id": "https://morgannmusic.uk/#person",
+            "name": "Morgann Rachedi",
+            "url": "https://morgannmusic.uk/morgannrachedi.html"
+          },
+          "subOrganization": [
+            { "@id": "https://mm-cp.uk/#organization" },
+            { "@id": "https://dev.mm-cp.uk/#organization" },
+            { "@id": "https://litual.ai.mm-cp.uk/#organization" },
+            { "@id": "https://games.morgannmusic.uk/#organization" }
+          ]
+        },
+        {
+          "@type": "RecordLabel",
+          "@id": "https://mm-cp.uk/#organization",
           "name": "Morgann Music CP",
-          "url": "https://mm-cp.uk",
+          "url": "https://mm-cp.uk/",
           "description": "Label et plateforme de distribution musicale indépendante.",
+          "parentOrganization": {
+            "@id": "https://platforms.morgannmusic.uk/#organization"
+          },
           "subOrganization": [
-            {
-              "@type": "Organization",
-              "name": "Morgann Music Link",
-              "alternateName": "Morgann Music Send",
-              "url": "https://link.morgannmusic.uk",
-              "description": "Service de centralisation des liens et de redirection vers les plateformes de streaming pour Morgann Music CP."
-            },
-            {
-              "@type": "Organization",
-              "name": "Morgann Music Play",
-              "url": "https://play.morgannmusic.uk",
-              "description": "Plateforme d'écoute et de diffusion musicale rattachée à Morgann Music CP."
-            },
-            {
-              "@type": "Organization",
-              "name": "Morgann Music Lyrics",
-              "url": "https://lyrics.morgannmusic.uk",
-              "description": "Service d'affichage et de gestion des paroles synchronisées rattaché à Morgann Music CP."
-            }
+            { "@id": "https://link.morgannmusic.uk/#organization" },
+            { "@id": "https://play.morgannmusic.uk/#organization" },
+            { "@id": "https://lyrics.morgannmusic.uk/#organization" }
           ]
         },
         {
           "@type": "Organization",
+          "@id": "https://link.morgannmusic.uk/#organization",
+          "name": "Morgann Music Link",
+          "alternateName": "Morgann Music Send",
+          "url": "https://link.morgannmusic.uk/",
+          "description": "Service de centralisation des liens et de redirection vers les plateformes de streaming pour Morgann Music CP.",
+          "parentOrganization": {
+            "@id": "https://mm-cp.uk/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://play.morgannmusic.uk/#organization",
+          "name": "Morgann Music Play",
+          "url": "https://play.morgannmusic.uk/",
+          "description": "Plateforme d'écoute et de diffusion musicale rattachée à Morgann Music CP.",
+          "parentOrganization": {
+            "@id": "https://mm-cp.uk/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://lyrics.morgannmusic.uk/#organization",
+          "name": "Morgann Music Lyrics",
+          "url": "https://lyrics.morgannmusic.uk/",
+          "description": "Service d'affichage et de gestion des paroles synchronisées rattaché à Morgann Music CP.",
+          "parentOrganization": {
+            "@id": "https://mm-cp.uk/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://dev.mm-cp.uk/#organization",
           "name": "Morgann Dev CP",
-          "url": "https://dev.mm-cp.uk",
-          "description": "Branche d'ingénierie logicielle et de développement d'infrastructures web."
+          "url": "https://dev.mm-cp.uk/",
+          "description": "Branche d'ingénierie logicielle et de développement d'infrastructures web.",
+          "parentOrganization": {
+            "@id": "https://platforms.morgannmusic.uk/#organization"
+          }
         },
         {
           "@type": "Organization",
+          "@id": "https://litual.ai.mm-cp.uk/#organization",
           "name": "Morgann AI CP",
-          "url": "https://litual.ai.mm-cp.uk",
-          "description": "Laboratoire de recherche en intelligence artificielle éditant Litual AI."
+          "url": "https://litual.ai.mm-cp.uk/",
+          "description": "Laboratoire de recherche en intelligence artificielle éditant Litual AI.",
+          "parentOrganization": {
+            "@id": "https://platforms.morgannmusic.uk/#organization"
+          }
         },
         {
           "@type": "Organization",
+          "@id": "https://games.morgannmusic.uk/#organization",
           "name": "Morgann Music Games",
-          "url": "https://games.morgannmusic.uk",
+          "url": "https://games.morgannmusic.uk/",
           "description": "Studio de création de jeux vidéo éditant Rhône Valley Racers.",
-          "subOrganization": [
-            {
-              "@type": "Organization",
-              "name": "Rhône Valley Racers",
-              "url": "https://games.morgannmusic.uk",
-              "description": "Projet et franchise de jeu vidéo de course 3D développé par Morgann Music Games."
-            }
-          ]
+          "parentOrganization": {
+            "@id": "https://platforms.morgannmusic.uk/#organization"
+          }
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://rhone-valley-racers.uk/#game",
+          "name": "Rhône Valley Racers",
+          "url": "https://rhone-valley-racers.uk/",
+          "description": "Jeu vidéo de course 3D en monde ouvert développé par Morgann Music Games.",
+          "author": {
+            "@id": "https://games.morgannmusic.uk/#organization"
+          },
+          "publisher": {
+            "@id": "https://games.morgannmusic.uk/#organization"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://platforms.morgannmusic.uk/#website",
+          "url": "https://platforms.morgannmusic.uk/",
+          "name": "Morgann Music Platforms",
+          "publisher": {
+            "@id": "https://platforms.morgannmusic.uk/#organization"
+          },
+          "inLanguage": "fr-FR"
         }
       ]
     }
@@ -98,12 +154,12 @@
     <div id="navbar-container"></div>
     <script src="/assets/js/navbar.js"></script>
 
-<!-- En-tête / Accueil -->
+    <!-- En-tête / Accueil -->
     <section class="accueil">
         <div class="accueil-content">
             <h1>Voici <span class="highlight">Morgann Music Platforms.</span></h1>
             <p>Découvrez toutes les branches, services et infrastructures de l'écosystème.</p>
-            
+
             <div class="accueil-pills">
                 <a href="#morgann-music" class="accueil-pill">Artiste</a>
                 <a href="#mmcp" class="accueil-pill">Distribution (CP)</a>
@@ -150,7 +206,8 @@
         <div class="mml-content">
             <h1>Morgann Music Link.</h1>
             <p>Morgann Music Link, anciennement Morgann Music Send, est la plateforme de centralisation des liens de
-                Morgann Music CP. Connecté au catalogue, ce service redirige automatiquement vers l'écoute sur tous les flux de
+                Morgann Music CP. Connecté au catalogue, ce service redirige automatiquement vers l'écoute sur tous les
+                flux de
                 streaming.</p>
             <p class="by">Une sous-branche de Morgann Music CP</p>
             <img src="assets/img/linkclair.png" alt="Morgann Music Link Logo" style="filter: invert(1)">
