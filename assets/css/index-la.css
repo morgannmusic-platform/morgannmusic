@@ -1,17 +1,7 @@
-@font-face {
-    font-family: 'Giker';
-    src: url('../font/giker/Gliker-Regular.woff2') format('woff2'),
-         url('../font/giker/Gliker-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-}
-
-
 :root {
     --bg-accueil: #FCEB9B;
     --txt-fn: #131F16;
-    }
+}
         
 
 
@@ -23,11 +13,10 @@
     }
         
     body {
-        min-height: 200vh;
+        min-height: 100vh;
         background-color: var(--bg-accueil);
-        color: var(--text-color-primary);
+        color: var(--txt-fn);
         font-family: 'Poppins', sans-serif;
-        text-shadow: 1px;
     }
 
 
@@ -37,8 +26,8 @@
     --glass-blur: blur(24px);
     --text-main: #1d1d1f;
     --text-secondary: #515154;
-    --accent-color: #ffe586; 
-    --accent-hover: #ffd16e;
+    --accent-color: #76497f; 
+    --accent-hover: #a278ad;
     --radius-large: 28px;
     --radius-medium: 18px;
     --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
@@ -79,7 +68,7 @@
 .timeline-section:hover, 
 .stats-section:hover {
     transform: translateY(-4px);
-    box-shadow: 0 20px 50px rgba(142, 134, 255, 0.1);
+    box-shadow: 0 20px 50px rgba(118, 73, 127, 0.15);
 }
 
 h2 {
@@ -108,7 +97,7 @@ p {
     gap: 32px;
     padding-left: 28px;
     margin-top: 30px;
-    border-left: 2px solid var(--glass-border);
+    border-left: 2px solid rgba(118, 73, 127, 0.3);
 }
 
 .timeline-event {
@@ -197,9 +186,6 @@ p {
 }
 
 @media (max-width: 768px) {
-    body {
-        padding-top: 80px;
-    }
     .history-container {
         gap: 32px;
         padding: 15px;
@@ -218,4 +204,9 @@ p {
     .stat-number {
         font-size: 2.6rem;
     }
+}
+
+.intro-section a {
+    color: var(--accent-color);
+    font-weight: 600;
 }
