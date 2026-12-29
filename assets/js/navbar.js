@@ -6,6 +6,7 @@ fetch("/assets/navbar/navbar.html")
         const navbar = document.getElementById('navbar');
         const menuToggle = document.getElementById('menu-toggle');
         const navLinks = document.getElementById('nav-links');
+        const logoImg = document.getElementById('logo');
 
         // Récupération dynamique des couleurs depuis les variables CSS de la page
         const rootStyles = getComputedStyle(document.documentElement);
@@ -27,6 +28,18 @@ fetch("/assets/navbar/navbar.html")
                 link.classList.add("active");
             }
         });
+
+        // Logo de la navbar selon la page courante
+        const branchLogos = {
+            "mm-cp.uk.html": "/assets/img/Logos/logo-rose.svg",
+            "ai.mm-cp.uk.html": "/assets/img/aicp.svg",
+            "dev.mm-cp.uk.html": "/assets/img/devcp-green.png",
+            "games.mm-cp.uk.html": "/assets/img/gamecp.png"
+        };
+
+        if (branchLogos[currentPath] && logoImg) {
+            logoImg.src = branchLogos[currentPath];
+        }
 
         // Gestion du scroll
         const handleScroll = () => {
