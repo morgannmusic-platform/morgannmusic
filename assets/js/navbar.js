@@ -21,20 +21,21 @@ fetch("/assets/navbar/navbar.html")
         }
         themeColorMeta.setAttribute('content', topThemeColor);
 
-        // Détection automatique de la page active
-        const currentPath = window.location.pathname.split("/").pop() || "index.html";
+        // GitHub Pages redirige les URLs .html vers leurs URLs sans extension.
+        const currentPath = (window.location.pathname.split("/").filter(Boolean).pop() || "index").replace(/\.html$/, "");
         navLinks.querySelectorAll("a").forEach(link => {
-            if (link.getAttribute("href") === currentPath) {
+            const linkPath = link.getAttribute("href") || "";
+            if (linkPath.replace(/\.html$/, "") === currentPath) {
                 link.classList.add("active");
             }
         });
 
         // Logo de la navbar selon la page courante
         const branchLogos = {
-            "mm-cp.uk.html": "/assets/img/Logos/logo-rose.svg",
-            "ai.mm-cp.uk.html": "/assets/img/aicp.svg",
-            "dev.mm-cp.uk.html": "/assets/img/devcp-green.png",
-            "games.mm-cp.uk.html": "/assets/img/gamecp.png"
+            "mm-cp.uk": "/assets/img/Logos/logo-rose.svg",
+            "ai.mm-cp.uk": "/assets/img/aicp.svg",
+            "dev.mm-cp.uk": "/assets/img/devcp-green.png",
+            "games.mm-cp.uk": "/assets/img/gamecp.png"
         };
 
         if (branchLogos[currentPath] && logoImg) {
